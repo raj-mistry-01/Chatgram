@@ -7,7 +7,7 @@ const Typing = require("./models/Typing.js")
 const connectToMongo = require("./database.js")
 connectToMongo();
 const app = express();
-app.use(cors());
+app.use(cors());x
 app.use(express.json());
 const port = 5000
 const server = app.listen(port, () => {
@@ -65,7 +65,7 @@ const setupChangeStream = (collectionName, eventName) => {
 
 setupChangeStream(Typing, 'typingdet');
 setupChangeStream(ChatMessage, 'newMessage');
-
+    
 
 
 process.on('unhandledRejection', (error) => {
